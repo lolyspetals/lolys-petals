@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--app-sans);
+  --font-serif: var(--app-serif);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  color-scheme: light;
+  --app-sans: var(--font-inter), var(--font-cairo), system-ui, sans-serif;
+  --app-serif: var(--font-playfair), var(--font-cairo), Georgia, serif;
+
+  --background: #fbf7f2;
+  --foreground: #1f4636;
+  --card: #fffdfa;
+  --card-foreground: #1f4636;
+  --popover: #fffdfa;
+  --popover-foreground: #1f4636;
+  --primary: #a65a50;
+  --primary-foreground: #fffaf5;
+  --secondary: #f3e3dc;
+  --secondary-foreground: #1f4636;
+  --muted: #f1ece4;
+  --muted-foreground: #5b6b60;
+  --accent: #b8955a;
+  --accent-foreground: #1f4636;
+  --destructive: #b4232c;
+  --border: #e6dccf;
+  --input: #ddd1c1;
+  --ring: #a65a50;
+  --radius: 0.875rem;
+}
+
+html[lang='ar'] {
+  --app-sans: var(--font-cairo), system-ui, sans-serif;
+  --app-serif: var(--font-cairo), system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background font-sans text-foreground;
+  }
+}
